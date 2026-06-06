@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+iflytek_seen.sqlite3
+monitor.log
+iflytek_render.html
+iflytek_render.png
+*:Zone.Identifier
